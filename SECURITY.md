@@ -41,9 +41,7 @@ Two kinds count:
   Use **GitHub's private vulnerability reporting** on the repository concerned:
   the Security tab, then "Report a vulnerability". Please do not open a public
   issue for something exploitable. If you would rather not use GitHub, email
-  [security@credda.io](mailto:security@credda.io?subject=Security%20disclosure),
-  the address published at
-  [achilleshq.ai/.well-known/security.txt](https://achilleshq.ai/.well-known/security.txt).
+  [security@achilleshq.ai](mailto:security@achilleshq.ai?subject=Security%20disclosure).
   Expect acknowledgement within 3 business days and an initial severity call
   within 10. There is no paid bounty programme. The org-wide policy is
   [`achilleshq/.github/SECURITY.md`](https://github.com/achilleshq/.github/blob/main/SECURITY.md).
