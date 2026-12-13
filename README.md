@@ -15,7 +15,7 @@ can check what a tool does with the report.**
 - **Status:** Demo. Public. Do not deploy it. Default branch `main`. Achilles,
   the product it was built for, is pre-release.
 - **Owner:** Engineering: Martin Muskov
-- **Links:** [Confluence home](https://credda.atlassian.net/wiki/spaces/credda/overview), [Jira Engineering board](https://credda.atlassian.net/jira/software/projects/EN/boards)
+- **Website and reports:** [achilleshq.ai](https://achilleshq.ai). A bug: open an issue here. A security problem: see [SECURITY.md](SECURITY.md), never a public issue.
 
 Toolshed is a small community tool-lending library, in TypeScript. Members
 borrow tools, tools come back late, somebody queues for the good router. It is
