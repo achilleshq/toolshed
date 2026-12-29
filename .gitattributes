@@ -1,0 +1,3 @@
+# `npm run check:seeded` compares SEEDED.md across line breaks, so a CRLF checkout,
+# which is the default of Git for Windows, fails it.
+* text=auto eol=lf
