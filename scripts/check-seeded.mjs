@@ -98,7 +98,10 @@ if (reports.length !== 19) problems.push(`issues/ holds ${reports.length} report
 // any. A `.skip`ped test is not listed, which is the point: skipping is how a
 // count falls silently while every suite still exits 0.
 const collected = (dir) => {
-  const out = execFileSync('npx', ['vitest', 'list', '--dir', dir, '--json'], {
+  // Vitest's own entry point, as in `check-repro-red.mjs`, and not `npx`: on
+  // Windows `npx` is a `.cmd`, which Node cannot start without a shell.
+  const vitest = join(root, 'node_modules', 'vitest', 'vitest.mjs');
+  const out = execFileSync(process.execPath, [vitest, 'list', '--dir', dir, '--json'], {
     cwd: root,
     encoding: 'utf8',
     stdio: ['ignore', 'pipe', 'ignore'],
