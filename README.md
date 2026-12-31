@@ -35,8 +35,8 @@ wrong on purpose.
 
 ## How it fits
 
-Achilles is Code Security and Quality for the Agentic Era. It is pre-release
-and is being built with early teams. Its engine takes a bug report or a security
+Achilles is Code Security and Quality for the Agentic Era. It is pre-release.
+Its engine takes a bug report or a security
 report and works on reproducing the failure and diagnosing the cause.
 
 Toolshed is one of the places the team checks that work, on defects whose
